@@ -4,26 +4,26 @@ Please follow these links for your desired topic:
 <details>
 <summary>Scripting reference</summary>
 
-- WaveManager
-- WaveConfigurator
-- StartPoints
-- StartPointPickers
-- Spawners
-- SpawnerPickers
-- EndPoints
-- Formation
+- [WaveManager]()
+- [WaveConfigurator]()
+- [StartPoints]()
+- [StartPointPickers]()
+- [Spawners]()
+- [SpawnerPickers]()
+- [EndPoints]()
+- [Formation]()
 
 </details>
 
 <details>
 <summary>Expanding</summary>
 
-- Custom Game Events
-- Custom StartPoints
-- Custom StartPointPickers
-- Custom Spawners
-- Custom SpawnerPickers
-- EndPoints for non-Unity navigation
-- Custom Formations
+- [Custom Game Events]()
+- [Custom StartPoints]()
+- [Custom StartPointPickers]()
+- [Custom Spawners]()
+- [Custom SpawnerPickers]()
+- [EndPoints for non-Unity navigation]()
+- [Custom Formations]()
 
 </details>

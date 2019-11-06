@@ -16,7 +16,7 @@ private IEnumerator WaveDeployment()
     // Get a reference to the picker by searching for the interface.
     // Then set the size with the amount of enemies for that wave.
     spawnerPicker = GetComponent<ISpawnerPicker>();
-    spawnerPicker.SetListSize(list[currentWave].enemies.Count);
+    spawnerPicker.SetListSize(waves[currentWave].enemies.Count);
 
     ...
 }
@@ -38,7 +38,8 @@ private IEnumerator WaveDeployment()
     int enemyIndex = spawnerPicker.GetIndex();
 
     // Spawn that enemy.
-    Instantiate(list[currentWave].enemies[enemyIndex].gameObject);
+    Instantiate(waves[currentWave].enemies[enemyIndex].gameObject);
+    
     ...
 }
 ```

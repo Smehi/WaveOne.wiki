@@ -4,14 +4,14 @@ Please follow these links for your desired topic:
 <details>
 <summary>Scripting reference</summary>
 
-- [WaveManager]()
-- [WaveConfigurator]()
-- [StartPoints]()
-- [StartPointPickers]()
-- [Spawners]()
-- [SpawnerPickers]()
-- [EndPoints]()
-- [Formation]()
+- [WaveManager](https://github.com/Smehi/WaveOne/wiki/SR-WaveManager)
+- [WaveConfigurator](https://github.com/Smehi/WaveOne/wiki/SR-WaveConfigurator)
+- [StartPoints](https://github.com/Smehi/WaveOne/wiki/SR-StartPoints)
+- [StartPointPickers](https://github.com/Smehi/WaveOne/wiki/SR-StartPointPickers)
+- [Spawners](https://github.com/Smehi/WaveOne/wiki/SR-SpawnerS)
+- [SpawnerPickers](https://github.com/Smehi/WaveOne/wiki/SR-SpawnerPickers)
+- [EndPoints](https://github.com/Smehi/WaveOne/wiki/SR-EndPoints)
+- [Formation](https://github.com/Smehi/WaveOne/wiki/SR-Formation)
 
 </details>
 

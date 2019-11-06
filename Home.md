@@ -8,7 +8,7 @@ Please follow these links for your desired topic:
 - [WaveConfigurator](https://github.com/Smehi/WaveOne/wiki/SR-WaveConfigurator)
 - [StartPoints](https://github.com/Smehi/WaveOne/wiki/SR-StartPoints)
 - [StartPointPickers](https://github.com/Smehi/WaveOne/wiki/SR-StartPointPickers)
-- [Spawners](https://github.com/Smehi/WaveOne/wiki/SR-SpawnerS)
+- [Spawners](https://github.com/Smehi/WaveOne/wiki/SR-Spawners)
 - [SpawnerPickers](https://github.com/Smehi/WaveOne/wiki/SR-SpawnerPickers)
 - [EndPoints](https://github.com/Smehi/WaveOne/wiki/SR-EndPoints)
 - [Formation](https://github.com/Smehi/WaveOne/wiki/SR-Formation)

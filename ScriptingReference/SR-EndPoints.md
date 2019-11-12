@@ -99,15 +99,13 @@ EndPoints is a list of the SinglePoint struct. This struct contains the actual e
 
 Examples:
 
-Remove item
+<b>Remove item</b>
 ```C#
 EndPoint ep = GetComponent<EndPoint>();
 ep.EndPoints.RemoveAt(3);
 ```
 
----
-
-Add item
+<b>Add item</b>
 ```C#
 public Transform myPoint;
 public List<GameObject> myEnemies;
@@ -122,9 +120,7 @@ ep.EndPoints.Add(new EndPoint.SinglePoint
 });
 ```
 
----
-
-Set list
+<b>Set list</b>
 ```C#
 public Transform myPoint1, myPoint2, myPoint3;
 public List<GameObject> myEnemies1, myEnemies2, myEnemies3;

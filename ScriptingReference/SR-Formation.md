@@ -1,4 +1,4 @@
-When object spawn they do so in formations. Even if the group size of that object is set to 1, the calculations just put them in the center. Currently there is only a single formation script which is the SquareFormation. This formation spawns object in a square, where is favors spreading in width (X-axis) over depth (Z-axis). It also spawns the object as close to eachother as possible. For formations there is a interface IFormation which says what methods it should contain.
+When object spawn they do so in formations. Even if the group size of that object is set to 1, the calculations just put them in the center. Currently there is only a single formation script which is the SquareFormation. This formation spawns object in a square, where it spreads in width (X-axis) first and then depth (Z-axis). It also spawns the object as close to eachother as possible. For formations there is a interface IFormation which says what methods it should contain.
 
 ### IFormation methods
 `List<Vector3> MakeFormation(GameObject gameObject, int groupSize)`

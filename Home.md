@@ -15,15 +15,4 @@ Please follow these links for your desired topic:
 
 </details>
 
-<details>
-<summary>Expanding</summary>
-
-- [Custom Game Events]()
-- [Custom StartPoints]()
-- [Custom StartPointPickers]()
-- [Custom Spawners]()
-- [Custom SpawnerPickers]()
-- [EndPoints for non-Unity navigation]()
-- [Custom Formations]()
-
-</details>
+[Manual](https://github.com/Smehi/WaveOne/wiki/Manual)

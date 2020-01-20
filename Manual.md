@@ -4,18 +4,18 @@ Thank you for considering this asset. The goal of this asset is to allow develop
 If you are more interested in the scripting reference please go back to the home page of this wiki.
  
 ### Contents
-[Note](#note)</br>
-[Editor](#editor)</br>
-[Game events](#game-events)</br>
-[Scripts](#scripts)</br>
-[WaveManager](#wavemanager)</br>
-[WaveConfigurator](#waveconfigurator)</br>
-[Start points](#start-points)</br>
-[Start point pickers](#start-point-pickers)</br>
-[Spawners](#spawners)</br>
-[Spawner pickers](#spawner-pickers)</br>
-[End points](#end-points)</br>
-[Formations](#formations)</br>
+[Note](#note)<br>
+[Editor](#editor)<br>
+[Game events](#game-events)<br>
+[Scripts](#scripts)<br>
+[WaveManager](#wavemanager)<br>
+[WaveConfigurator](#waveconfigurator)<br>
+[Start points](#start-points)<br>
+[Start point pickers](#start-point-pickers)<br>
+[Spawners](#spawners)<br>
+[Spawner pickers](#spawner-pickers)<br>
+[End points](#end-points)<br>
+[Formations](#formations)<br>
 [Demo](#demo)
 
 ### Note
